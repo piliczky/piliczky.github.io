@@ -13,6 +13,17 @@ tags:
   - Game Development
 ---
 
+### Overview
+
+A commercially released strategy hybrid combining tower defence, RTS, and incremental progression. I built the game in GameMaker around automation, autonomous swarms, scalable upgrades, and minimal micromanagement.
+
+### My Contribution
+
+- Developed the autonomous friendly-swarm behaviours.
+- Built the building, resource, combat, and progression systems.
+- Designed the mathematical upgrade structure for exponential growth.
+- Optimised the drawing pipeline to support hundreds of active entities.
+
 <div class="cta-group" style="display: flex; justify-content: center; gap: 1rem; margin-top: -1rem; margin-bottom: 2rem; flex-wrap: wrap;">
     <a href="https://store.steampowered.com/app/4313330/Swarmex/" target="_blank" style="text-decoration: none;">
         <button style="background: #a333c8; color: white; border: 1px solid #a333c8; padding: 0.6rem 1.5rem; border-radius: 4px; cursor: pointer; font-weight: bold; display: flex; align-items: center; gap: 8px; transition: background 0.2s ease, transform 0.2s ease;" onmouseover="this.style.background='#c04ad9'; this.style.transform='scale(1.05)'" onmouseout="this.style.background='#a333c8'; this.style.transform='scale(1)'">
@@ -43,7 +54,7 @@ tags:
 
 *Official trailer showing the automated combat, building systems, and progression loop.*
 
-### Art & Asset Breakdown
+### Selected Art & Marketing Material
 
 <div class="stack gap-4">
     <img 
@@ -67,7 +78,7 @@ tags:
     </p>
 </div>
 
-### Technical Implementation
+### Problems Solved
 
 * **Zero-Micro AI:** Developed custom autonomous behaviors for friendly swarms, ensuring they react intelligently to threats without player input.
 * **Incremental Scalability:** Engineered a math-heavy upgrade system that handles exponential power growth while maintaining game balance.
@@ -75,3 +86,8 @@ tags:
 * **Systems Architecture:** Built a modular building system that allows for easy expansion of new tower types and resource loops.
 
 **Release:** Published on Steam and Itch.io.
+
+### Tools & Skills
+
+* **Tools:** GameMaker Studio 2, GML
+* **Skills:** Systems design, autonomous AI, scalable progression, rendering optimisation, building systems, commercial release preparation

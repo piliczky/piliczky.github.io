@@ -7,13 +7,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const work = await getCollection('work');
 
+const featuredUnrealOrder = [
+    'sky-hawk-survivors',
+    'space-mission-to-mars',
+];
+
 const threeDOrder = [
     'vintage-camera',
     'stylised_courtyard',
     'bathroom',
+    'spyro-dragon',
     'gibson-guitar',
     'offroad-vehicle',
-    'spyro-dragon',
 ];
 
 const threeDProjects = work
@@ -24,13 +29,20 @@ const threeDProjects = work
         return threeDOrder.indexOf(aSlug) - threeDOrder.indexOf(bSlug);
     });
 
+const featuredUnrealProjects = work
+    .filter((project) => featuredUnrealOrder.includes(project.id.split('/').at(-1) ?? ''))
+    .sort((a, b) => {
+        const aSlug = a.id.split('/').at(-1) ?? '';
+        const bSlug = b.id.split('/').at(-1) ?? '';
+        return featuredUnrealOrder.indexOf(aSlug) - featuredUnrealOrder.indexOf(bSlug);
+    });
+
 const unrealAndGameOrder = [
     'sky-hawk-survivors',
+    'space-mission-to-mars',
     'dead-sky-delivery',
     'zombie-derby',
-    'swarmex',
     'the-fortune-taker',
-    'space-mission-to-mars',
 ];
 
 const unrealAndGameProjects = work
@@ -43,36 +55,27 @@ const unrealAndGameProjects = work
         const bSlug = b.id.split('/').at(-1) ?? '';
         return unrealAndGameOrder.indexOf(aSlug) - unrealAndGameOrder.indexOf(bSlug);
     });
+
+const additionalGameProjects = unrealAndGameProjects.filter(
+    (project) => !featuredUnrealOrder.includes(project.id.split('/').at(-1) ?? '')
+);
 ---
 
 <BaseLayout
-    title="Gavin Piliczky | 3D Artist & Game Developer"
-    description="3D art and game development portfolio by Gavin Piliczky, specialising in asset creation, Unreal Engine and Blueprint systems."
+    title="Gavin Piliczky | 3D Generalist & Unreal Engine Developer"
+    description="Portfolio of Gavin Piliczky, a 3D Generalist and Unreal Engine Developer specialising in game-ready assets, environments, procedural materials, and Blueprint gameplay systems."
 >
     <div class="stack gap-20">
         <main class="wrapper portfolio-wrapper stack gap-12">
             <section class="intro">
-                <h1>3D Artist & Game Developer</h1>
-                <p>I create 3D assets and build gameplay systems in Unreal Engine and Blueprints, using Maya and Substance Painter for asset production.</p>
+                <h1>3D Generalist & Unreal Engine Developer</h1>
+                <p>I create game-ready assets, environments and interactive systems using Maya, Blender, Substance Painter and Unreal Engine. My work combines 3D production with Blueprint development, procedural tools, real-time VFX and lighting.</p>
             </section>
 
-            <section id="game-development" class="portfolio-section stack gap-6">
+            <section id="featured-work" class="portfolio-section three-d-section stack gap-6">
                 <header class="section-heading">
-                    <h2>Unreal Engine & Game Development</h2>
-                </header>
-
-                <ul class="game-grid">
-                    {unrealAndGameProjects.map((project) => (
-                        <li>
-                            <PortfolioPreview project={project} />
-                        </li>
-                    ))}
-                </ul>
-            </section>
-
-            <section id="3d-work" class="portfolio-section three-d-section stack gap-6">
-                <header class="section-heading">
-                    <h2>3D Art & Assets</h2>
+                    <h2>Featured 3D Art & Assets</h2>
+                    <p>Environment art, character sculpting, hard-surface modelling, texturing, materials and real-time asset production.</p>
                 </header>
 
                 <Grid>
@@ -84,10 +87,39 @@ const unrealAndGameProjects = work
                 </Grid>
             </section>
 
+            <section id="unreal-development" class="portfolio-section secondary-section stack gap-6">
+                <header class="section-heading">
+                    <h2>Featured Unreal Engine Development</h2>
+                    <p>Blueprint gameplay systems, procedural tools, real-time VFX, lighting and interactive presentation.</p>
+                </header>
+
+                <Grid>
+                    {featuredUnrealProjects.map((project) => (
+                        <li>
+                            <PortfolioPreview project={project} />
+                        </li>
+                    ))}
+                </Grid>
+            </section>
+
+            <section id="game-development" class="portfolio-section secondary-section stack gap-6">
+                <header class="section-heading">
+                    <h2>Additional Unreal Engine & Game Development</h2>
+                    <p>Completed team projects, Blueprint systems and public showcases supporting my Unreal Engine experience.</p>
+                </header>
+
+                <ul class="game-grid">
+                    {additionalGameProjects.map((project) => (
+                        <li>
+                            <PortfolioPreview project={project} />
+                        </li>
+                    ))}
+                </ul>
+            </section>
+
             <aside class="supporting-work">
                 <p>Additional work</p>
                 <a href="/Tech/">VFX & Cinematics</a>
-                <a href="/2D/">2D Art</a>
             </aside>
         </main>
 
@@ -157,11 +189,18 @@ const unrealAndGameProjects = work
         padding-top: 0.5rem;
     }
 
+    .section-heading p {
+        max-width: 60ch;
+        margin-top: 0.65rem;
+        color: var(--gray-400);
+        font-size: var(--text-md);
+    }
+
     #game-development .section-heading {
         margin-bottom: 0.5rem;
     }
 
-    .three-d-section {
+    .secondary-section {
         margin-top: 3rem;
     }
 
@@ -205,7 +244,7 @@ const unrealAndGameProjects = work
             gap: 0.75rem;
         }
 
-        .three-d-section {
+        .secondary-section {
             margin-top: 2rem;
         }
 

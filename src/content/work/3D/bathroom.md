@@ -20,6 +20,19 @@ tags:
 
 ---
 
+### Overview
+
+A real-time environment recreation built from a photographic reference. My work focused on matching the room's layout and visual character while creating the key props, materials, lighting, and final Unreal Engine presentation.
+
+### My Contribution
+
+- Recreated the layout, lighting, colours, and prop placement from reference.
+- Modelled and textured the vanity, heater, light fixture, jar, towel rack, and supporting assets.
+- Created procedural floor and wall tile materials in Substance Designer.
+- Assembled, lit, and rendered the environment in Unreal Engine.
+
+### Reference
+
 <div class="stack gap-4">
     <img 
         src="/assets/3D/Bathroom/Bathroom_Original.png" 
@@ -31,7 +44,7 @@ tags:
     </p>
 </div>
 
-Custom props were modelled, UV mapped, and textured for the final Unreal Engine scene.
+### Selected Asset Breakdowns
 
 <div style="aspect-ratio: 16 / 9; width: 100%; margin-top: 1.5rem; margin-bottom: 2rem;">
     <video 
@@ -83,9 +96,8 @@ I created the bathroom's floor and wall tile materials procedurally in Substance
     </p>
 </div>
 
-### Technical Implementation
+### Tools & Skills
 
-- Recreated the layout, lighting, colours, and prop placement from reference.
-- Modelled and textured the vanity, heater, light fixture, jar, towel rack, and other supporting assets.
-- Authored wood, ceramic, metal, glass, tile, and painted materials, including procedural floor and wall tiles in Substance Designer.
-- Assembled, lit, and rendered the environment in Unreal Engine.
+- **Tools:** Unreal Engine, Blender, Substance Painter, Substance Designer
+- **Skills:** Environment art, prop creation, UV mapping, PBR texturing, procedural materials, scene assembly, lighting
+- **Context:** Individual university environment project based on a photographic reference

@@ -12,6 +12,15 @@ tags:
   - Concept Art
 ---
 
+### Overview
+
+An individual collection of original fantasy weapon concepts exploring silhouette, colour, lighting, and magical effects.
+
+### My Contribution
+
+- Designed and painted each weapon in Photoshop using a Wacom tablet.
+- Developed distinct silhouettes and material cues for swords, bows, and axes.
+
 ### Featured Artwork
 
 | | |
@@ -22,7 +31,7 @@ tags:
 
 *Finished fantasy weapon concepts created in Photoshop.*
 
-### Summary
+### Tools & Skills
 
-- Created with Photoshop and a Wacom drawing tablet.
-- Focused on silhouette, colour, lighting, and magical effects.
+- **Tools:** Adobe Photoshop, Wacom tablet
+- **Skills:** Concept art, prop design, digital painting, silhouette, colour, lighting effects

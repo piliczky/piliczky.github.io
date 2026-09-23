@@ -12,7 +12,18 @@ tags:
   - Nuke
 ---
 
-### Animation & Compositing
+### Overview
+
+A full-pipeline VFX study integrating an original CG robot into handheld warehouse footage. I captured and tracked the plate, created and animated the robot, matched the lighting, and completed the final composite.
+
+### My Contribution
+
+- Captured the live-action plate and matchmoved the camera in Nuke.
+- Modelled the robot in Maya and textured it in Substance Painter.
+- Animated and lit the robot, then matched its shadows to the warehouse floor.
+- Composited the final shot in Nuke.
+
+### Problems Solved
 
 * **Camera Tracking:** Establishing a stable 3D point cloud from the handheld footage.
 * **Lighting Match:** Aligning the CG lighting to the natural light of the warehouse bay.
@@ -37,8 +48,8 @@ tags:
 
 *Final composite of the animated robot in the tracked warehouse footage.*
 
-### Summary
+### Tools & Skills
 
-- Captured the live-action plate and matchmoved the camera in Nuke.
-- Modelled in Maya and textured in Substance Painter.
-- Animated, lit, shadow-matched, and composited the robot into the shot.
+- **Tools:** Maya, Substance Painter, Nuke
+- **Skills:** Hard-surface modelling, texturing, animation, camera tracking, lighting match, shadow catching, compositing
+- **Scope:** Individual VFX integration study

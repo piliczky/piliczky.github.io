@@ -14,6 +14,19 @@ tags:
   - Substance Painter
 ---
 
+### Overview
+
+A modular environment focused on stylised shape language, reusable construction, cohesive materials, lighting, and atmosphere. I built the architectural kit and hero props in Maya, then textured the assets in Substance Painter and assembled the final presentation.
+
+### My Contribution
+
+- Designed and modelled the modular courtyard kit and supporting props.
+- Built reusable stairs, columns, railings, paving, and decorative elements.
+- Created a consistent hand-painted material treatment across the environment.
+- Assembled and lit the scene to guide the eye through the central courtyard.
+
+### Selected Breakdowns
+
 ![Breakdown of the stairs assets](/assets/3D/Stylised_Courtyard/Stairs_Breakdown.png)
 
 *Modular stair pieces designed to assemble consistently throughout the environment.*
@@ -31,10 +44,10 @@ tags:
   Your browser does not support the video tag.
 </video>
 
-*Screenshots showing the production of the scene.*
+*Final environment presentation showing the modular assets, materials, and lighting together.*
 
-### Summary
+### Tools & Skills
 
-- Built as a modular environment using reusable architectural pieces.
-- Modelled in Maya and textured in Substance Painter.
-- Focused on stylised shapes, material consistency, lighting, and atmosphere.
+- **Tools:** Maya, Substance Painter
+- **Skills:** Environment art, modular construction, prop creation, stylised texturing, scene assembly, lighting
+- **Scope:** Individual environment project

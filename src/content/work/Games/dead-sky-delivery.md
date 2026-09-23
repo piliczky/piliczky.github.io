@@ -64,6 +64,12 @@ The game puts the player in control of a blimp travelling between floating locat
 * **Map Architecture:** Designed a data-driven map system, using large data tables to define locations, characters, and their relationships.
 * **Quest System:** Created the quest flow for collecting delivery jobs, tracking objectives, and locating destinations on the map.
 
+### Tools & Skills
+
+* **Tools:** Unreal Engine, Blueprints, data tables
+* **Skills:** Gameplay programming, vehicle controls, combat, UI implementation, map systems, quest architecture
+* **Project type:** Multidisciplinary university team project; I served as Lead Programmer
+
 ### Data-Driven Map & Quest Systems
 
 The map and quest features contain the largest share of my code for the project. I structured them around data tables so each map point and NPC quest giver could be configured as an entry rather than requiring one-off logic. This made the content easier for the team to extend and kept travel, quest selection, destinations, rewards, and map markers connected through a shared structure.

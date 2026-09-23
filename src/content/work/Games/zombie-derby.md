@@ -32,6 +32,13 @@ tags:
 
 *Gameplay showing vehicle combat, zombie collisions, skull collection, and upgrades.*
 
+### My Contribution
+
+- Led the game design and gameplay programming.
+- Built the physics-based vehicle movement and combat feel.
+- Developed the core gameplay loop and skull-based progression.
+- Created a modular upgrade system for weapons and vehicle statistics.
+
 ### AVCon Showcase
 
 Our team exhibited Zombie Derby in the AVCon Indie Games Room, where it was the main attraction at our booth. I also showcased my game SWARMEX alongside it, giving attendees the opportunity to play both projects and speak with us about their development.
@@ -54,8 +61,8 @@ Our team exhibited Zombie Derby in the AVCon Indie Games Room, where it was the 
 * **Isaac Brooks:** 3D Truck Modeling
 * **Michael Simons:** 3D Environment Art
 
-### Technical Implementation
+### Tools & Skills
 
-- Built the physics-based vehicle movement and combat feel.
-- Developed the core gameplay loop and skull-based progression.
-- Created a modular upgrade system for weapons and vehicle statistics.
+- **Tools:** Unreal Engine, Blueprints
+- **Skills:** Game design, vehicle physics, combat, progression systems, upgrade architecture, team development
+- **Project type:** Team-developed university game exhibited at AVCon

@@ -13,6 +13,18 @@ tags:
   - Character Art
 ---
 
+### Overview
+
+A two-week high-poly character study sculpted and vertex-painted entirely in ZBrush. The project focused on stylised anatomy, silhouette, readable forms, and colour placement rather than a game-ready retopology and UV workflow.
+
+### My Contribution
+
+- Sculpted the character and supporting display base in ZBrush.
+- Developed the stylised anatomy, proportions, expression, and silhouette.
+- Applied the final colour directly through ZBrush vertex painting.
+
+### Selected Views
+
 ![Alternate view of the Spyro Dragon sculpt](/assets/3D/Spyro_Dragon/Dragon_2.png)
 
 *Front, three-quarter, and side renders of the Spyro-inspired character model.*
@@ -24,8 +36,8 @@ tags:
 
 *Turntable of the completed high-poly sculpt.*
 
-### Summary
+### Tools & Skills
 
-- Sculpted and vertex-painted entirely in ZBrush.
-- Focused on stylised anatomy, readable shapes, and silhouette.
-- This is a high-poly study rather than a retopologised game-ready asset.
+- **Tools:** ZBrush
+- **Skills:** Digital sculpting, stylised anatomy, shape language, silhouette, vertex painting
+- **Scope:** Individual high-poly study; no UV or texture-set breakdown applies because colour was vertex-painted in ZBrush

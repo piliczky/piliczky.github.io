@@ -31,13 +31,15 @@ tags:
 
 *A gameplay demonstration and technical breakdown of the systems developed for Sky Hawk Survivors.*
 
-### Project Overview
+### Overview
 
 Sky Hawk Survivors is a personal project I developed in my spare time over approximately six months while studying. The player pilots an armed helicopter and defends a city from an invading UFO force, supported by automated friendly turrets.
 
-I programmed all gameplay systems using Unreal Engine Blueprints and created the primary helicopter model. The project allowed me to combine vehicle controls, combat, artificial intelligence, procedural generation, physics interactions, and destructible environments in one playable prototype.
+The project combines vehicle controls, combat, artificial intelligence, procedural generation, physics interactions, and destructible environments in one playable prototype.
 
-### Gameplay Systems
+### My Contribution
+
+I programmed all gameplay systems using Unreal Engine Blueprints and created the primary helicopter model.
 
 * **Helicopter Flight:** Built responsive flight controls covering lift, pitch, rotation, stabilisation, and main and rear propeller behaviour.
 * **Weapons & Targeting:** Implemented machine guns, missiles, weapon switching, crosshair targeting, and enemy tracking.
@@ -60,7 +62,12 @@ I programmed all gameplay systems using Unreal Engine Blueprints and created the
     </p>
 </div>
 
-### Credits
+### Tools & Skills
+
+* **Tools:** Unreal Engine 5, Blueprints, Procedural Content Generation
+* **Skills:** Vehicle systems, state-machine AI, targeting, combat, physics interactions, destructible environments, procedural tools
+
+### Credits & Assets
 
 * **Gavin Piliczky:** Game design, Blueprint programming, gameplay systems, and primary helicopter model.
 * **Tom Walker:** Darker green helicopter and green turret models.

@@ -8,24 +8,34 @@ import CallToAction from '../components/CallToAction.astro';
 import PortfolioPreview from '../components/PortfolioPreview.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-// Filter for Game Dev projects and sort Newest First
+const projectOrder = [
+    'sky-hawk-survivors',
+    'space-mission-to-mars',
+    'dead-sky-delivery',
+    'zombie-derby',
+    'the-fortune-taker',
+];
+
 const projects = (await getCollection('work'))
     .filter((project) => 
-        project.data.tags.includes('Game Development') || 
-        project.data.tags.includes('Programming')
+        projectOrder.includes(project.id.split('/').at(-1) ?? '')
     )
-    .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
+    .sort((a, b) => {
+        const aSlug = a.id.split('/').at(-1) ?? '';
+        const bSlug = b.id.split('/').at(-1) ?? '';
+        return projectOrder.indexOf(aSlug) - projectOrder.indexOf(bSlug);
+    });
 ---
 
 <BaseLayout
-    title="Gavin Piliczky | Game Development"
-    description="Explore game design, blueprints, and technical programming projects by Gavin Piliczky."
+    title="Gavin Piliczky | Unreal Engine & Game Development"
+    description="Explore Unreal Engine Blueprint systems and additional game-development projects by 3D Generalist and Unreal Engine Developer Gavin Piliczky."
 >
     <div class="stack gap-20">
         <main class="wrapper stack gap-8">
             <Hero
-                title="Game Development"
-                tagline="Gameplay systems, programming, design, and finished projects built in Unreal Engine and GameMaker."
+                title="Unreal Engine & Game Development"
+                tagline="Blueprint gameplay systems, technical prototypes, and completed projects, with additional GameMaker development experience."
                 align="start"
             />
             

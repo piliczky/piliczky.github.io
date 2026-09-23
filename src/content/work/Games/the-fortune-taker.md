@@ -35,7 +35,11 @@ tags:
     Artwork by Arien Van Stralen
 </p>
 
-### Technical Implementation
+### My Contribution
+
+I served as Lead Programmer and Concept Designer during the two-week game jam, building the core interaction systems and helping shape the game's central tarot-and-dice concept.
+
+### Problems Solved
 
 * **Bone-Casting Physics:** A system for rolling "bones" onto a pentagram board where landing locations dynamically activate specific card triggers.
 * **Modular Card Framework:** A flexible architecture that allowed for rapid iteration of card abilities and effects.
@@ -58,6 +62,12 @@ tags:
 </div>
 
 *Gameplay tutorial covering health, card triggers, bone casting, and re-roll mechanics.*
+
+### Tools & Skills
+
+* **Tools:** Unreal Engine, Blueprints
+* **Skills:** Rapid prototyping, physics interactions, modular card systems, turn-state management, dialogue integration
+* **Project type:** Two-week collaborative game jam project
 
 ### The Team
 

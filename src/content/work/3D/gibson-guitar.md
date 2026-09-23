@@ -13,6 +13,18 @@ tags:
   - Substance Painter
 ---
 
+### Overview
+
+A six-week subdivision-modelling study based on a real Gibson Les Paul. I modelled the guitar in Maya, textured it in Substance Painter, and produced the final presentation in Arnold.
+
+### My Contribution
+
+- Recreated the body, neck, hardware, controls, and smaller construction details from physical and photographic reference.
+- Built subdivision topology intended for close presentation renders rather than a real-time triangle budget.
+- Created the wood, metal, plastic, and painted materials in Substance Painter.
+
+### Selected Breakdown
+
 ![Wireframe overlay showing the guitar's subdivision topology](/assets/3D/Gibson_Guitar/Guitar_Render_Final_Wireframe.png)
 
 *Wireframe overlay of the subdivision model. This assessment had no real-time triangle limit.*
@@ -32,8 +44,8 @@ tags:
 
 *A short product-style presentation created after completing the assessment.*
 
-### Summary
+### Tools & Skills
 
-- Modelled in Maya, textured in Substance Painter and rendered in Arnold over six weeks.
-- Recreated from a real Gibson Les Paul using physical and photographic reference.
-- Built as a subdivision asset for presentation rather than real-time use.
+- **Tools:** Maya, Substance Painter, Arnold
+- **Skills:** Hard-surface modelling, subdivision topology, reference matching, PBR texturing, product presentation
+- **Scope:** Individual assessment project; no real-time triangle limit was specified

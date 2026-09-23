@@ -15,6 +15,16 @@ tags:
 
 ---
 
+### Overview
+
+An individual collection of game-ready pixel-art studies covering vehicles, characters, environments, tiles, props, and looping animation.
+
+### My Contribution
+
+- Created the sprites, sprite sheets, animation loops, tiles, and assembled environments in Aseprite.
+- Worked with limited palettes to maintain readability at small resolutions.
+- Used DawnBringer palettes sourced from Lospec in selected studies.
+
 ### Vehicle Sprite Animation
 
 |                                       |                                             |                                    |
@@ -59,8 +69,8 @@ tags:
 
 *Assorted small props and game-ready pixel assets.*
 
-### Summary
+### Tools & Skills
 
-- Created in Aseprite using limited palettes, including DawnBringer sets from Lospec.
-- Covers sprite sheets, looping animation, tiles, environments, characters, vehicles, and props.
-- Focused on readability and efficient asset creation for games.
+- **Tools:** Aseprite
+- **Skills:** Pixel art, sprite sheets, frame-by-frame animation, tilesets, environment assembly, limited-palette design
+- **External resources:** Selected DawnBringer colour palettes sourced through Lospec

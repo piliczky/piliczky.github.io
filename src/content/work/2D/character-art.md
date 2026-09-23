@@ -15,6 +15,15 @@ tags:
 
 ---
 
+### Overview
+
+An individual collection of original fantasy character concepts created in Photoshop with a Wacom tablet.
+
+### My Contribution
+
+- Developed each character from rough sketches into a finished digital painting.
+- Focused on silhouette, anatomy, colour, lighting, and atmosphere.
+
 ### Featured Artwork
 
 |                                            |                                            |
@@ -23,8 +32,7 @@ tags:
 
 *A reptilian warrior and underwater fantasy character, painted in Photoshop using a Wacom tablet.*
 
-### Summary
+### Tools & Skills
 
-- Original fantasy character concepts created in Photoshop.
-- Developed from rough sketches into finished digital paintings.
-- Focused on silhouette, anatomy, colour, lighting, and atmosphere.
+- **Tools:** Adobe Photoshop, Wacom tablet
+- **Skills:** Character design, digital painting, anatomy, lighting, colour, visual storytelling

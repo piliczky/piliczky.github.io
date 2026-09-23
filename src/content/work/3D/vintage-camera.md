@@ -13,6 +13,19 @@ tags:
   - Substance Painter
 ---
 
+### Overview
+
+A detailed prop study based on photographic and mechanical reference. I created the model in Maya and developed the realistic materials and surface wear in Substance Painter.
+
+### My Contribution
+
+- Modelled the camera and its mechanical components.
+- Built readable topology across the folding body, lens assembly, metal fittings, and smaller controls.
+- Textured the leather, painted metal, brass, glass, and aged surface details.
+- Balanced wear and material variation while keeping the reference-driven construction legible.
+
+### Selected Breakdown
+
 ![Wireframe view of the vintage camera model](/assets/3D/Vintage_Camera/Vintage_Camera_Wireframe.png)
 
 *Wireframe view showing the camera's mechanical components and topology.*
@@ -24,8 +37,8 @@ tags:
 
 *Turntable showing the finished model, materials, and surface wear.*
 
-### Summary
+### Tools & Skills
 
-- Modelled in Maya from photographic and mechanical reference.
-- Textured in Substance Painter with realistic materials and wear.
-- Created during 3D modelling studies at Flinders University and CDW Studios.
+- **Tools:** Maya, Substance Painter
+- **Skills:** Hard-surface modelling, topology, reference analysis, PBR texturing, material definition
+- **Context:** Individual study project completed at Flinders University and CDW Studios

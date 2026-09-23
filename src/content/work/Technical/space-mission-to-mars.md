@@ -12,6 +12,17 @@ tags:
   - Storytelling
 ---
 
+### Overview
+
+A six-week Unreal Engine 5 cinematic built around a spacecraft failure and emergency descent to Mars. The project combines environment assembly, Niagara effects, Sequencer, spline-driven motion, camera work, and character animation.
+
+### My Contribution
+
+- Created all Niagara particle effects, including engine-failure sparks and atmospheric-entry effects.
+- Constructed and lit the Mars environment using a NASA surface scan and Unreal atmospheric volumes.
+- Animated spacecraft flight paths with splines and built camera-shake effects for the crash sequence.
+- Blended purchased character animations with a custom rig for the ejection sequence.
+
 ### The Short Film
 
 <div style="aspect-ratio: 16 / 9; width: 100%; margin-top: 1.5rem; margin-bottom: 2rem;">
@@ -46,7 +57,7 @@ tags:
 
 *Breakdown of the environment, VFX, flight paths, and animation systems.*
 
-### Technical Implementation
+### Problems Solved
 
 * **Niagara VFX:** I created all particle effects from scratch in Niagara, including the engine failure sparks and atmospheric entry effects.
 * **Environment Design:** Mars was constructed as a large-scale sphere utilizing an authentic NASA surface scan, rendered with UE5’s atmospheric volumes for realistic light scattering.
@@ -55,8 +66,9 @@ tags:
 
 ---
 
-### Credits & Tools
-* **Visual Effects & Environment:** Gavin Piliczky
-* **VFX Mentorship:** Sean Goldfinch
-* **Assets:** Models sourced via Fab.com; Music and SFX licensed through Envato.
-* **Software:** Unreal Engine 5, Niagara, Sequencer.
+### Tools, Credits & Assets
+
+* **Tools:** Unreal Engine 5, Niagara, Sequencer
+* **My work:** Environment assembly, lighting, VFX, animation systems, cameras, editing, and final presentation
+* **VFX mentorship:** Sean Goldfinch
+* **External assets:** Models sourced through Fab.com; music and sound effects licensed through Envato
