@@ -16,8 +16,6 @@ tags:
 
 A full-pipeline VFX study integrating an original CG robot into handheld warehouse footage. I captured and tracked the plate, created and animated the robot, matched the lighting, and completed the final composite.
 
-### What I Created
-
 - Captured the live-action plate and matchmoved the camera in Nuke.
 - Modelled the robot in Maya and textured it in Substance Painter.
 - Animated and lit the robot, then matched its shadows to the warehouse floor.

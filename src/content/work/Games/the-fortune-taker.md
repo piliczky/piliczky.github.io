@@ -35,8 +35,6 @@ tags:
     Artwork by Arien Van Stralen
 </p>
 
-### My Role
-
 I served as Lead Programmer and Concept Designer during the two-week game jam, building the core interaction systems and helping shape the game's central tarot-and-dice concept.
 
 ### Problems Solved

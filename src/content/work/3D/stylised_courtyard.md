@@ -18,8 +18,6 @@ tags:
 
 A modular environment focused on stylised shape language, reusable construction, cohesive materials, lighting, and atmosphere. I built the architectural kit and hero props in Maya, then textured the assets in Substance Painter and assembled the final presentation.
 
-### What I Created
-
 - Designed and modelled the modular courtyard kit and supporting props.
 - Built reusable stairs, columns, railings, paving, and decorative elements.
 - Created a consistent hand-painted material treatment across the environment.

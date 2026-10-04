@@ -17,8 +17,6 @@ tags:
 
 A two-week high-poly character study sculpted and vertex-painted entirely in ZBrush. The project focused on stylised anatomy, silhouette, readable forms, and colour placement rather than a game-ready retopology and UV workflow.
 
-### What I Created
-
 - Sculpted the character and supporting display base in ZBrush.
 - Developed the stylised anatomy, proportions, expression, and silhouette.
 - Applied the final colour directly through ZBrush vertex painting.

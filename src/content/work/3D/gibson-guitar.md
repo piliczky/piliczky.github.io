@@ -17,8 +17,6 @@ tags:
 
 A six-week subdivision-modelling study based on a real Gibson Les Paul. I modelled the guitar in Maya, textured it in Substance Painter, and produced the final presentation in Arnold.
 
-### What I Created
-
 - Recreated the body, neck, hardware, controls, and smaller construction details from physical and photographic reference.
 - Built subdivision topology intended for close presentation renders rather than a real-time triangle budget.
 - Created the wood, metal, plastic, and painted materials in Substance Painter.

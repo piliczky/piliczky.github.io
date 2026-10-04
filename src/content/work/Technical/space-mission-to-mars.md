@@ -16,8 +16,6 @@ tags:
 
 A six-week Unreal Engine 5 cinematic built around a spacecraft failure and emergency descent to Mars. The project combines environment assembly, Niagara effects, Sequencer, spline-driven motion, camera work, and character animation.
 
-### What I Created
-
 - Created all Niagara particle effects, including engine-failure sparks and atmospheric-entry effects.
 - Constructed and lit the Mars environment using a NASA surface scan and Unreal atmospheric volumes.
 - Animated spacecraft flight paths with splines and built camera-shake effects for the crash sequence.

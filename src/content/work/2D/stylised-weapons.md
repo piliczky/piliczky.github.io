@@ -16,8 +16,6 @@ tags:
 
 An individual collection of original fantasy weapon concepts exploring silhouette, colour, lighting, and magical effects.
 
-### What I Created
-
 - Designed and painted each weapon in Photoshop using a Wacom tablet.
 - Developed distinct silhouettes and material cues for swords, bows, and axes.
 

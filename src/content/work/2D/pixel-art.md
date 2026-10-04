@@ -19,8 +19,6 @@ tags:
 
 An individual collection of game-ready pixel-art studies covering vehicles, characters, environments, tiles, props, and looping animation.
 
-### What I Created
-
 - Created the sprites, sprite sheets, animation loops, tiles, and assembled environments in Aseprite.
 - Worked with limited palettes to maintain readability at small resolutions.
 - Used DawnBringer palettes sourced from Lospec in selected studies.
