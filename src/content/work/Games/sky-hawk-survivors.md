@@ -37,7 +37,7 @@ Sky Hawk Survivors is a personal project I developed in my spare time over appro
 
 The project combines vehicle controls, combat, artificial intelligence, procedural generation, physics interactions, and destructible environments in one playable prototype.
 
-### My Contribution
+### What I Built
 
 I programmed all gameplay systems using Unreal Engine Blueprints and created the primary helicopter model.
 

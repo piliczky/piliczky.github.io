@@ -32,7 +32,7 @@ tags:
 
 *Gameplay showing vehicle combat, zombie collisions, skull collection, and upgrades.*
 
-### My Contribution
+### My Role
 
 - Led the game design and gameplay programming.
 - Built the physics-based vehicle movement and combat feel.

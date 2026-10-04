@@ -56,7 +56,7 @@ The game puts the player in control of a blimp travelling between floating locat
     </p>
 </div>
 
-### My Contribution
+### My Role
 
 * **Blimp Controls:** Programmed the player's flight controls and movement behaviour.
 * **Combat:** Implemented the blimp's shooting mechanics.

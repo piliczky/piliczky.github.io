@@ -17,7 +17,7 @@ tags:
 
 A detailed prop study based on photographic and mechanical reference. I created the model in Maya and developed the realistic materials and surface wear in Substance Painter.
 
-### My Contribution
+### What I Created
 
 - Modelled the camera and its mechanical components.
 - Built readable topology across the folding body, lens assembly, metal fittings, and smaller controls.

@@ -21,7 +21,7 @@ tags:
 
 A stylised, low-poly vehicle designed as a real-time game asset. I created the model, UV layout, texture set, renders, and final presentation sheet.
 
-### My Contribution
+### What I Created
 
 - Designed and modelled in Blender as a low-poly real-time asset.
 - UV mapped with UniV using consistent texel density.

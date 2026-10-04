@@ -17,7 +17,7 @@ tags:
 
 A commercially released strategy hybrid combining tower defence, RTS, and incremental progression. I built the game in GameMaker around automation, autonomous swarms, scalable upgrades, and minimal micromanagement.
 
-### My Contribution
+### What I Built
 
 - Developed the autonomous friendly-swarm behaviours.
 - Built the building, resource, combat, and progression systems.

@@ -24,7 +24,7 @@ tags:
 
 A real-time environment recreation built from a photographic reference. My work focused on matching the room's layout and visual character while creating the key props, materials, lighting, and final Unreal Engine presentation.
 
-### My Contribution
+### What I Created
 
 - Recreated the layout, lighting, colours, and prop placement from reference.
 - Modelled and textured the vanity, heater, light fixture, jar, towel rack, and supporting assets.

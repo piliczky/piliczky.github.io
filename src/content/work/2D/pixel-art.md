@@ -19,7 +19,7 @@ tags:
 
 An individual collection of game-ready pixel-art studies covering vehicles, characters, environments, tiles, props, and looping animation.
 
-### My Contribution
+### What I Created
 
 - Created the sprites, sprite sheets, animation loops, tiles, and assembled environments in Aseprite.
 - Worked with limited palettes to maintain readability at small resolutions.

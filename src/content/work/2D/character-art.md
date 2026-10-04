@@ -19,7 +19,7 @@ tags:
 
 An individual collection of original fantasy character concepts created in Photoshop with a Wacom tablet.
 
-### My Contribution
+### What I Created
 
 - Developed each character from rough sketches into a finished digital painting.
 - Focused on silhouette, anatomy, colour, lighting, and atmosphere.
